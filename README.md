@@ -1,5 +1,5 @@
 # SpringClean-Frontend
-# Features:
+**Features:**
 - Users are able to create companies
 - Become Cleaners in that company
 - Can book from that companys
